@@ -1,0 +1,4 @@
+interface:
+  display_name: "中式影像创作"
+  short_description: "从一件小事写出三镜故事，制作中式电影首帧、逐镜创作卡与 MUSE 动作词"
+  default_prompt: "用 $chinese-film 做一期新中式影像，按我的账号审美完成三镜、一镜一卡和 MUSE 动作词。"
